@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rostov's Coffee &amp; Tea - Product Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#004d40", // Deep, forest green
+                    "secondary": "#D2B48C", // Muted earth tone
+                    "highlight": "#a3b18a", // Lighter, mossy green
+                    "background-light": "#F9F9F7", // Off-white
+                    "background-dark": "#1a1a1a", // Dark gray for dark mode
+                    "text-light": "#333333", // Dark, earthy gray
+                    "text-dark": "#E0E0E0", // Light gray for dark mode
+                    "border-light": "#e0e0e0",
+                    "border-dark": "#444444",
+                },
+                fontFamily: {
+                    "display": ["Work Sans", "sans-serif"],
+                    "body": ["Merriweather", "serif"] // Not used per user's request to use a single sans-serif for consistency, but kept in config if needed.
+                },
+                borderRadius: {
+                    "DEFAULT": "0.5rem",
+                    "lg": "0.75rem",
+                    "xl": "1rem",
+                    "full": "9999px"
+                },
+            },
+        },
+    }
+</script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        font-size: 24px;
+    }
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="w-full border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-6 lg:px-8 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-50">
+<div class="max-w-7xl mx-auto flex items-center justify-between whitespace-nowrap py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-primary text-3xl">eco</span>
+<h2 class="text-xl font-bold leading-tight tracking-tight">Rostov's Coffee &amp; Tea</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Coffee</a>
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Tea</a>
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Subscriptions</a>
+<a class="text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">About Us</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full size-10 hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full size-10 hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full size-10 hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBX4kbEWyaboXqOOcY1ELzM-Zg-T8PwlHUXOYINYBRtm_uHAyuCsy7evmcpX6cGD5y21FnDqZnuUD7H-uCmpge1tbWrDN-MIzt5KjdGlleJvBo8BAQ45zi97FTS0iFtbt-NQFwg7LgU6lyMpCdP7Ysh9XoDxiphiGZCtSOjNSwitcgMUdcHAhCFf_-f_3k2SlXeGAdaR2qm71aoLHYq2MFUcV7KnwZlfbTAiHTn8J_8sY9Wuc8XzAoHc_OqY4iILFXr2btgciSRc1s");'></div>
+</div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16">
+<div class="flex flex-wrap gap-2 mb-8">
+<a class="text-sm font-medium leading-normal text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary" href="#">Home</a>
+<span class="text-sm font-medium leading-normal text-text-light/70 dark:text-text-dark/70">/</span>
+<a class="text-sm font-medium leading-normal text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary" href="#">Coffee</a>
+<span class="text-sm font-medium leading-normal text-text-light/70 dark:text-text-dark/70">/</span>
+<span class="text-sm font-medium leading-normal text-text-light dark:text-text-dark">Ethiopia Yirgacheffe</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-24">
+<div class="flex flex-col gap-4">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl" data-alt="A beautifully packaged bag of Ethiopia Yirgacheffe coffee beans." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAl6WO-pAk_a2vQ2QtRc0mNlXy14A7IqnqXKfe7zqQiyaHgzHAIbmIaqrESe15t2wkWuwdd19wbMCQfNm6_ABWzYn6C79m34NaZnO63HKKb6K30JdN9ZBDimCw7BYiJ1r7nrhbwb0-ouZEmLmWBTFdJvd1RUurHWcX1gL0xYaSukZfqubQM1RFa_KtU7yyJe2Yb_JM93DNOjTslh2CuUPQ_ZmiYY8gQksS5j-VDgO3vv_0hplb_W6B8GVDZ-cre1BPHYB4Sy08U4OE");'></div>
+<div class="grid grid-cols-4 gap-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg border-2 border-primary" data-alt="Close-up of roasted coffee beans." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD8pKBUo7MjAQCPHf3e0uyX4anfeJTh1mEaHE6WlUZJGZ55OYRZOBd7IoT27Oex5Wti4lYawzhxdJ-qhMcAiX6U_cT4sHO6SebAGWWBP3pB7sGAaXPshnN5achBk-BBHIVFepHWPFPl74pYeoqXPaljwxMiehG8qYMyASe16v1jnfbHdYFm1IBXBOYSMnetw7rxUoJBLggX1dV11rdUmN2LCGVr_S7uEBdbMHXKrr56dCrI44AvVMEiDHDiYKbfdHA0I3t1eFsPyjs");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A brewed cup of black coffee." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9pevOUAjdHRMy-XJVFRZfZSs_w6PwwqSNj4zuw0LfWIJTzxpTcO2KqHKVLxgHZSK4ROq70Gy7yl4HSFBEcekqRj30PXPe1RNIjTxlieKnKqJlXuE1IGg3oyigX29XJ6f7upmQVf49-kTZY2B0zFyrJ6S2nlBZoy6IUdekYeltXbJSTrjS454MbGMCPki6vSJrdzzA97S5Vvh6cHkPAFAGo0MO3ypsp-dg-PEJUR-xRy1UGZAexyWHcUXwxrFwYhIWX4LrBm-dYfM");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Coffee farm landscape in Ethiopia." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9WuqDsvGOmwDhW5ULUdRzWRu7Tf3wuCBKcs9oV_rSzc5m_69bsKJG8MSjHQJh8Pi865aRnA9FmIKkY7JEHMOJqLiSps-71WBb5aqUBN9IAeGeVSjEA8a0gB21Gha76RMUejxREHfuXKumP1mSYu4z6WX3fazINRSuP3-RydQWz2Pcr0Iykx0xXPhRFl07CQYeuG-adfafhOXbGK5b26Qkl9U6_4oiLhoK3WOTQl-SFfakt9xYauwr4TnrBfp7jTsX0w3m55sCu8o");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Another view of the product packaging." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6xskt88gb2EcURCMLHdabt8UZujfQlnATBZLNmkvnyLse9S_U0voyZBBsfbKYXy5FvtZoYKgagfVNdh2hDQzW78lQVDXHggmvJDk5LL2HPvOinBs4wqnNu85K3wMQZH1vyB6Shf4Bbve0v7kwrkDqucKBcV1I78uV4i2fIdL-sRNv4D18ijHz7APlfeIJQyucy1X7Zb9tB9xpxzt4Avyp4DlWSvw85dTjljaEBW9rDHD084CcOYCGTIJ-3YQqPp4vU_IuV3NaIiA");'></div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-3 mb-3">
+<span class="inline-block py-1 px-3 rounded-full bg-highlight/30 text-primary dark:text-highlight text-xs font-bold">ORGANIC</span>
+<span class="inline-block py-1 px-3 rounded-full bg-highlight/30 text-primary dark:text-highlight text-xs font-bold">FAIR TRADE</span>
+</div>
+<h1 class="text-4xl lg:text-5xl font-black leading-tight tracking-tighter mb-2">Ethiopia Yirgacheffe</h1>
+<p class="text-text-light/80 dark:text-text-dark/80 mb-6">Bright, complex, and floral with notes of citrus and berry.</p>
+<div class="border-y border-border-light dark:border-border-dark py-6 mb-6">
+<div class="space-y-4">
+<label class="flex items-center p-4 border-2 border-primary rounded-lg cursor-pointer bg-primary/5">
+<input checked="" class="form-radio text-primary focus:ring-primary" name="purchase-option" type="radio" value="onetime"/>
+<div class="ml-4 flex-grow">
+<span class="font-bold text-lg text-primary">One-time Purchase</span>
+<p class="text-text-light/90 dark:text-text-dark/90 text-2xl font-bold mt-1">$18.50</p>
+</div>
+</label>
+<label class="flex items-center p-4 border border-border-light dark:border-border-dark rounded-lg cursor-pointer hover:border-primary/70 transition-colors">
+<input class="form-radio text-primary focus:ring-primary" name="purchase-option" type="radio" value="subscribe"/>
+<div class="ml-4 flex-grow">
+<div class="flex justify-between items-center">
+<span class="font-bold text-lg">Subscribe &amp; Save</span>
+<span class="text-sm font-bold py-1 px-2.5 rounded-full bg-highlight/30 text-primary dark:text-highlight">SAVE 15%</span>
+</div>
+<p class="text-text-light/90 dark:text-text-dark/90 text-2xl font-bold mt-1">$15.72 <span class="text-base font-normal text-text-light/70 dark:text-text-dark/70">/ month</span></p>
+</div>
+</label>
+</div>
+</div>
+<div class="space-y-6 mb-8">
+<div class="flex justify-between items-center">
+<label class="font-bold" for="grind-select">Grind</label>
+<select class="w-1/2 rounded-lg border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="grind-select" name="grind">
+<option>Whole Bean</option>
+<option>French Press</option>
+<option>Drip</option>
+<option>Espresso</option>
+</select>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-bold">Quantity</span>
+<div class="flex items-center border border-border-light dark:border-border-dark rounded-lg">
+<button aria-label="Decrease quantity" class="px-3 py-2 text-lg hover:bg-black/5 dark:hover:bg-white/10 rounded-l-md">-</button>
+<span aria-live="polite" class="px-4 py-2 border-x border-border-light dark:border-border-dark">1</span>
+<button aria-label="Increase quantity" class="px-3 py-2 text-lg hover:bg-black/5 dark:hover:bg-white/10 rounded-r-md">+</button>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<button class="flex w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 bg-secondary text-primary gap-2 text-base font-bold leading-normal tracking-[0.015em] hover:bg-secondary/90 transition-colors">
+<span class="material-symbols-outlined">autorenew</span>
+<span>Subscribe Now</span>
+</button>
+<div class="flex items-center justify-center p-3 rounded-lg bg-green-50 dark:bg-green-900/20 text-green-800 dark:text-green-300">
+<span class="material-symbols-outlined mr-2">storefront</span>
+<p class="text-sm font-medium">Available for Local Pickup</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 lg:mt-24 border-t border-border-light dark:border-border-dark pt-12">
+<div class="flex border-b border-border-light dark:border-border-dark mb-8">
+<button class="py-3 px-5 text-lg font-bold border-b-2 border-primary text-primary">Description</button>
+<button class="py-3 px-5 text-lg font-medium text-text-light/60 dark:text-text-dark/60 hover:text-primary">Origin &amp; Farm</button>
+<button class="py-3 px-5 text-lg font-medium text-text-light/60 dark:text-text-dark/60 hover:text-primary">Sustainability</button>
+</div>
+<div class="prose prose-lg dark:prose-invert max-w-none text-text-light dark:text-text-dark">
+<p>Experience the exquisite and vibrant flavors of Ethiopia Yirgacheffe, a world-renowned coffee celebrated for its bright, clean taste and distinct floral notes. Grown in the high-altitude, fertile lands of the Yirgacheffe region, this single-origin coffee is a true delight for the senses.</p>
+<p>Our light roast profile brings out the bean's inherent complexity, revealing layers of lemon zest, sweet berry, and a delicate, tea-like finish. It's an exceptionally aromatic coffee that brews a beautifully balanced cup, perfect for pour-over, drip, or a bright, refreshing cold brew.</p>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

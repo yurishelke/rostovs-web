@@ -1,26 +1,85 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F5F5F5;
+  --foreground: #212121;
+  --primary: #3D9970;
+  --brand-brown: #4A2C2A;
+  --brand-cream: #F5F5F5;
+  --brand-green: #3D9970;
+  --brand-text-light: #212121;
+  --brand-text-dark: #EAEAEA;
+  --background-light: #F5F5F5;
+  --background-dark: #102213;
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-brand-brown: var(--brand-brown);
+  --color-brand-cream: var(--brand-cream);
+  --color-brand-green: var(--brand-green);
+  --color-brand-text-light: var(--brand-text-light);
+  --color-brand-text-dark: var(--brand-text-dark);
+  --color-background-light: var(--background-light);
+  --color-background-dark: var(--background-dark);
   --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-work-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #102213;
+    --foreground: #EAEAEA;
+    --primary: #3D9970;
+    --brand-brown: #4A2C2A;
+    --brand-cream: #F5F5F5;
+    --brand-green: #3D9970;
+    --brand-text-light: #212121;
+    --brand-text-dark: #EAEAEA;
+    --background-light: #F5F5F5;
+    --background-dark: #102213;
   }
 }
 
+/* Custom CSS Classes from HTML */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-display);
+}
+
+/* Layout classes */
+.layout-container {
+  @apply flex h-full grow flex-col;
+}
+
+.layout-content-container {
+  @apply flex flex-col max-w-6xl flex-1;
+}
+
+/* Container queries */
+@container (min-width: 480px) {
+  .\@container {
+    /* Container query styles will be implemented in components */
+  }
+}
+
+/* Material Symbols font */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
 }
